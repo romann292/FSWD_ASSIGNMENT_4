@@ -1,0 +1,139 @@
+/* ------------------------------------------------------------------
+   FixFlow design tokens
+   A work-order look: blueprint-grey paper, slate ink, safety-yellow
+   for the one action that matters on each screen.
+------------------------------------------------------------------ */
+:root {
+  --paper: #eef1f4;
+  --surface: #ffffff;
+  --ink: #1c2733;
+  --ink-soft: #2c3a49;
+  --steel: #5b6b7c;
+  --line: #cbd3dc;
+  --line-soft: #e1e6eb;
+  --signal: #f2b705;
+  --signal-deep: #c99500;
+  --signal-wash: #fff6d6;
+
+  --st-open: #2f6fdb;
+  --st-assigned: #7a5af8;
+  --st-progress: #c77800;
+  --st-resolved: #138a72;
+  --st-closed: #4a5563;
+  --st-cancelled: #c2413a;
+
+  --danger: #c2413a;
+  --danger-wash: #fdeceb;
+  --warn-wash: #fff4dc;
+  --ok: #138a72;
+
+  --font-body: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-head: 'IBM Plex Sans Condensed', 'IBM Plex Sans', system-ui, sans-serif;
+
+  --r-control: 4px;
+  --r-panel: 8px;
+  --shadow-lift: 0 10px 30px rgba(28, 39, 51, 0.18);
+  --focus: 0 0 0 3px rgba(242, 183, 5, 0.55);
+
+  --sidebar-w: 248px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--ink);
+  background: var(--paper);
+  -webkit-font-smoothing: antialiased;
+}
+
+body.no-scroll {
+  overflow: hidden;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-head);
+  font-weight: 600;
+  line-height: 1.2;
+  margin: 0;
+  letter-spacing: -0.005em;
+}
+
+h1 {
+  font-size: 1.95rem;
+}
+
+h2 {
+  font-size: 1.15rem;
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  color: var(--st-open);
+  text-underline-offset: 2px;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+:focus-visible {
+  outline: none;
+  box-shadow: var(--focus);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.muted {
+  color: var(--steel);
+}
+
+.text-warn {
+  color: var(--st-progress);
+  font-weight: 600;
+}
+
+.prose {
+  max-width: 72ch;
+  white-space: pre-line;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

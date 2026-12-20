@@ -1,0 +1,14 @@
+{
+  "name": "fixflow-assignment-4",
+  "private": true,
+  "version": "1.0.0",
+  "description": "FixFlow full stack: React frontend + NestJS backend (CS-301 Assignment 4)",
+  "author": "Roman Fatima (241878)",
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "backend": "npm --prefix backend run start:dev",
+    "frontend": "npm --prefix frontend run dev",
+    "build": "npm --prefix backend run build && npm --prefix frontend run build",
+    "test": "npm --prefix backend test"
+  }
+}
