@@ -146,6 +146,7 @@ The Assignment 3 API is unchanged apart from these additions (all existing tests
 | `GET /api/categories/all` (dispatcher) | The categories page also lists deactivated categories so they can be re-activated |
 | `GET /api/requests` items include `categoryName`, `requesterName`, `assignedTechnicianName` | Tables show names instead of IDs |
 | `GET /api/requests/:id` includes `category`, `requester` and `actorName` on each history entry | The detail page and history show names |
+| Password hashing uses `bcryptjs` (pure JavaScript) instead of `bcrypt` | `bcrypt` is a native module; new npm versions skip its build script, which crashes the server. `bcryptjs` installs anywhere with the same API |
 | Tests use an in-memory database unless they name a `*test*` file | Previously `npm test` overwrote `data/fixflow.sqlite` and removed the demo accounts |
 
 Backend tests: `cd backend && npm test` (7 tests, all passing).

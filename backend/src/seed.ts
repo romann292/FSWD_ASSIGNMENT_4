@@ -1,5 +1,5 @@
 import { NestFactory } from '@nestjs/core';
-import * as bcrypt from 'bcrypt';
+import * as bcrypt from 'bcryptjs';
 import { AppModule } from './app.module';
 import { FIXFLOW_STORE } from './storage/storage.constants';
 import { IFixFlowStorage } from './storage/storage.interface';

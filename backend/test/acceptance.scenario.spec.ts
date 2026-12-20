@@ -65,7 +65,7 @@ describe('FixFlow Acceptance Scenarios (CS-301 Specification)', () => {
       active: true,
     });
 
-    const bcrypt = require('bcrypt');
+    const bcrypt = require('bcryptjs');
     const pass = await bcrypt.hash('Password123', 10);
 
     const dispatcher = await storage.createUser({
